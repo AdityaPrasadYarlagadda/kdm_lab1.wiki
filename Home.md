@@ -6,7 +6,7 @@ a) Checking if all Characters are in lower case or not.
 b) Joining the characters in a file using a symbol. 
 c) Replacing a character with specific character.
 
-I have faced an issue with creating two subfolders in the Github (Source, Documents).
+I have faced an issue with creating two subfolders in the Github (Source,icp). while storing data from google colab to github same data is getting stored in both source and main branch and got confused over it.
 
 I have attached all the screenshots that show the code snippets and output.
 
