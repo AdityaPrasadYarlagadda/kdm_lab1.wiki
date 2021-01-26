@@ -14,4 +14,4 @@ Google colab:https://colab.research.google.com/drive/1PmX1wqEFRuFnD-EV_ci8VLH-ps
 
 Git Hub:https://github.com/AdityaPrasadYarlagadda/kdm_lab1
 
-Video:
+Video: https://youtu.be/GtsBfXII2tg
